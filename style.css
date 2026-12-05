@@ -1,1 +1,20 @@
+<!--navbar-->
+.navbar {
+  background-color: #000000;
+}
+.navbar-brand {
+  color: #fff;
+}
+.navbar-nav .nav-link {
+  color: #ccc;
+}
+.navbar-nav .nav-link:hover {
+  color: #fff;
+}
 
+<!--hero-section-->
+.hero-section {
+  background-color: #ccffcc;
+  padding: 100px 0;
+  text-align: center;
+}
