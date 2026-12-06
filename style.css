@@ -34,7 +34,26 @@
 .our-product-section {
     background-color: #0a2540;
     padding: 80px 0;
-    text-align: center;
+    color: white;
+}
+
+.products.section h2 {
+    color: white;
+}
+
+.product-section p {
+    color: #d1d9e6;
+}
+
+.product-section .card{
+    background-color: #14365e;
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+
+.product-section .card p{
+    color: #d1d9e6;
 }
 
 /* contact-section */
